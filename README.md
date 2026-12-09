@@ -197,13 +197,13 @@ All private IP addresses, domain names, SSL certificates, API tokens, admin IDs,
 
 VPN in Happ:
 
-<img width="872" height="451" alt="Screenshot 2026-09-17 235223" src="https://github.com/user-attachments/assets/9034411b-cbb3-4642-a4b5-b4bea88b13a7" />
+<img width="872" height="451" alt="image" src="https://github.com/user-attachments/assets/70b7d1c0-378b-4151-a9f0-598d520c7615" />
 
 Telegram-bot:
 
-<img width="544" height="436" alt="Screenshot 2026-09-17 235100" src="https://github.com/user-attachments/assets/5e8d693a-e6f5-4d58-b18a-f0e2cf6a9ede" />
-<img width="658" height="839" alt="Screenshot 2026-09-17 234735" src="https://github.com/user-attachments/assets/edefbe76-20f0-4fa4-8c5c-f25813099bd9" />
-<img width="657" height="622" alt="Screenshot 2026-09-17 234813" src="https://github.com/user-attachments/assets/8f82da20-519b-4deb-b5d4-a85f1f74ef10" />
+<img width="544" height="436" alt="image" src="https://github.com/user-attachments/assets/eea85518-b6e8-4384-98c1-c9d2fbc0d81f" />
+<img width="658" height="839" alt="image" src="https://github.com/user-attachments/assets/76b97552-6929-46c7-9b77-e2172cf396e5" />
+<img width="657" height="622" alt="image" src="https://github.com/user-attachments/assets/1a84581e-22eb-4f16-97ed-c226f1c65a2f" />
 
 Statistic on 9/18/26:
 
