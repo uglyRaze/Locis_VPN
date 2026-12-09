@@ -207,6 +207,6 @@ Telegram-bot:
 
 Statistic on 9/18/26:
 
-<img width="1899" height="968" alt="image" src="https://github.com/user-attachments/assets/c9873031-f8c3-474e-a9b0-88ba7fd0d398" />
+<img width="1899" height="968" alt="image" src="https://github.com/user-attachments/assets/5c441f9a-28b3-4124-88a1-d74d2f67472c" />
 
 (green - active, blue - all users, yellow - paid users, purple - new users of 24h)
