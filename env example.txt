@@ -1,0 +1,48 @@
+# ───────── Shared secret between bot and middleware ─────────
+# Generate with: openssl rand -hex 32   (must be identical in both services)
+API_TOKEN=
+
+# ───────── server.js (middleware) ─────────
+XUI_BASE_URL=http://127.0.0.1:54321
+XUI_BASE_PATH=/your_xui_secret_path
+XUI_USERNAME=
+XUI_PASSWORD=
+# If the panel is https with a self-signed cert, prefer trusting its CA:
+# XUI_CA_PATH=/etc/ssl/xui-ca.pem
+# ...or (loopback hosts ONLY) skip verification explicitly:
+# XUI_ALLOW_SELF_SIGNED=true
+XUI_INBOUND_ID=1
+
+SERVER_DOMAIN=vpn.example.com
+SERVER_PORT=443
+REALITY_SNI=
+REALITY_PBK=
+REALITY_SID=
+
+SSL_CERT_PATH=./certs/fullchain.pem
+SSL_KEY_PATH=./certs/privkey.pem
+PORT=3001
+# Only the bot's IP(s) may call /create-key and /extend-subscription (optional, defence in depth):
+# API_ALLOWED_IPS=203.0.113.10
+# Set when running behind nginx/Caddy so req.ip is the real client address:
+# TRUST_PROXY=1
+MAX_DEVICES=7
+DEVICE_TTL_DAYS=3
+
+# ───────── bot.py ─────────
+BOT_TOKEN=
+BOT_USERNAME=
+CHANNEL_ID=@your_channel
+ADMIN_ID=
+ROBO_LOGIN=
+ROBO_PASS1=
+ROBO_PASS2=
+# Must match the algorithm chosen in the Robokassa cabinet (md5 | sha1 | sha256 | sha384 | sha512)
+ROBO_HASH=sha256
+IS_TEST=0
+API_BASE_URL=https://vpn.example.com:3001
+# API_CA_PATH=/etc/ssl/private-ca.pem
+# Keep the webhook behind a reverse proxy that terminates TLS:
+WEBHOOK_HOST=127.0.0.1
+WEBHOOK_PORT=8000
+# TERMS_URL=https://example.github.io/terms/
