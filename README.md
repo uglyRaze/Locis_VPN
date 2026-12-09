@@ -13,7 +13,7 @@
 
 The platform operated for over half a year before being officially archived. The public-facing reason for the closure may not fully reflect the underlying circumstances: the primary reason for shutting down the project was **the need to protect the safety and privacy of my family in the context of the legal and regulatory environment in the Russian Federation**.
 
-At the time the project was opened/launched, I was **16 years old** (04.07.2026). At the time it was closed/archived, I was **17 years old** (09.10.2026). This context is relevant to understanding the circumstances under which the project was developed, operated, and ultimately discontinued.
+At the time the project was opened/launched, I was **16 years old** (04.04.2026). At the time it was closed/archived, I was **17 years old** (09.10.2026). This context is relevant to understanding the circumstances under which the project was developed, operated, and ultimately discontinued.
 
 The code in this repository is the **security-hardened archive version**: after the shutdown I reviewed the original code, documented its weaknesses and fixed them (see [Security Design](#-security-design)).
 
